@@ -1,5 +1,7 @@
 # Movie Explorer & Watchlist App
 
+Live Demo:  https://charlasaiprasad.github.io/movie-explorer-watchlist/
+
 A React-based movie browsing and personal watchlist application.
 
 ## Features
